@@ -18,7 +18,7 @@ VIOLYNK is an early release for Windows 10 and 11 (64-bit).
 - **Wake a computer** over your network, and use your phone's browser as a remote.
 - **Terminal and agents:** open a command line on your other computer, or ask its assistant.
 - **ComfyUI:** choose which of your computers runs a job. ComfyUI itself is installed separately.
-- **GPU sharing** is a paid feature.
+- **GPU sharing** is a paid feature; it needs a licence that includes it.
 
 ## Your privacy
 
@@ -33,7 +33,7 @@ VIOLYNK uses a direct network cable first, then your home network, and Tailscale
 
 ## Install
 
-1. Download `VIOLYNK-Setup-0.6.4.exe` from the latest release.
+1. Download `VIOLYNK-Setup-0.6.5.exe` from the latest release.
 2. Run it. The installer is not code-signed yet, so Windows SmartScreen may warn: choose **More info**, then **Run anyway**.
 3. Windows asks once for permission to set up firewall rules.
 4. Install VIOLYNK on the second computer, open both, and pair them.
