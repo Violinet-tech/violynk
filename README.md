@@ -2,7 +2,7 @@
 
 ![A traveller before a glowing padlock ringed with blue light](hero.jpg)
 
-**[Download for Windows](https://github.com/Violinet-tech/violynk/releases/latest)** · [violynk.violinettech.ai](https://violynk.violinettech.ai)
+**[Download for Windows](https://github.com/Violinet-tech/violynk/releases/latest)** · [violynk.violinettech.ai](https://violynk.violinettech.ai) · [Slides](docs/slides.html) · [User guide](docs/USER-GUIDE.md)
 
 One desk for your computers and your phone. Send files, share the clipboard, show or watch a screen, and use one mouse and keyboard across your machines.
 VIOLYNK is an early release for Windows 10 and 11 (64-bit).
